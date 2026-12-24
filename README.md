@@ -1,5 +1,11 @@
 # pfQuest
 
+## About this fork
+
+This fork of [brues-code/pfQuest](https://github.com/brues-code/pfQuest) adds one fix: herb and ore icons on the minimap now fade to the hollow circle near you every time. Without it, an icon sometimes stays at full strength until you toggle the herb tracking.
+
+The fix is offered to brues-code as a pull request. Once it lands there, use brues-code/pfQuest again.
+
 <img src="https://raw.githubusercontent.com/The-Kludge-Bureau/pfQuest/main/_img/mode.png" float="right" align="right" width="25%">
 
 pfQuest is a quest helper and database browser for World of Warcraft Vanilla (1.12), The Burning Crusade (2.4.3), and Wrath of the Lich King (3.3.5a). Accept a quest and the relevant NPCs, monsters, and objects are automatically pinned on your world map and minimap. Open the database browser to look up any unit, item, or game object in the game — or use the chat commands to build macros for tracking gathering nodes.
